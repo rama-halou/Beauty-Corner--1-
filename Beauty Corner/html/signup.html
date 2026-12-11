@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up | Beauty Corner</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <a class="logo" href="index.html">Beauty Corner</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="signup.html" aria-current="page">Sign Up</a></li>
+          <li><a href="contact.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="signup">
+        <h2>Create your account</h2>
+        <form action="signup.html" method="get">
+          <fieldset>
+            <legend>Account details</legend>
+            <label for="name">Full name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Your full name"
+              minlength="3"
+              required
+            />
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              required
+            />
+            <label for="pass">Password</label>
+            <input
+              type="password"
+              id="pass"
+              name="password"
+              placeholder="At least 8 characters"
+              minlength="8"
+              pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,}"
+              title="Use at least 8 characters with letters and numbers"
+              required
+            />
+            <label for="phone">Phone</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="0900000000"
+              pattern="[0-9]{10}"
+              title="Enter 10 digits"
+              required
+            />
+            <label for="bday">Birthday</label>
+            <input type="date" id="bday" name="birthday" required />
+          </fieldset>
+
+          <fieldset>
+            <legend>Your makeup style</legend>
+
+            <fieldset>
+              <legend>Skin type</legend>
+              <label class="inline"
+                ><input
+                  type="radio"
+                  name="skin"
+                  value="dry"
+                  required
+                />Dry</label
+              >
+              <label class="inline"
+                ><input type="radio" name="skin" value="oily" />Oily</label
+              >
+              <label class="inline"
+                ><input type="radio" name="skin" value="mixed" />Mixed</label
+              >
+            </fieldset>
+
+            <label for="fav">Favourite category</label>
+            <select id="fav" name="favourite" required>
+              <option value="">Choose one</option>
+              <optgroup label="Lips">
+                <option value="gloss">Lip gloss</option>
+                <option value="liner">Lip liner</option>
+              </optgroup>
+              <optgroup label="Face">
+                <option value="blush">Blush</option>
+              </optgroup>
+            </select>
+
+            <fieldset>
+              <legend>I want news about</legend>
+              <label class="inline"
+                ><input
+                  type="checkbox"
+                  name="news"
+                  value="offers"
+                />Offers</label
+              >
+              <label class="inline"
+                ><input type="checkbox" name="news" value="new" />New
+                products</label
+              >
+            </fieldset>
+
+            <label for="notes">Anything we should know?</label>
+            <textarea
+              id="notes"
+              name="notes"
+              rows="3"
+              placeholder="Allergies, favourite shades..."
+            ></textarea>
+          </fieldset>
+          <label class="inline"
+            ><input type="checkbox" name="terms" required />I agree to the terms
+            and conditions</label
+          >
+          <p>
+            <input type="submit" value="Create account" />
+            <input type="reset" value="Clear" />
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Cruelty-free makeup made for your everyday glow.</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="signup.html">Sign Up</a></li>
+          <li><a href="contact.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 Beauty Corner. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
